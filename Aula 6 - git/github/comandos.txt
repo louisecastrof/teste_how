@@ -1,0 +1,11 @@
+ls 				 list
+ls - a 			 list all
+cd 				 change directory
+cd .  			 pasta (própria)
+cd .. 			 voltar pasta mãe
+pwd 			 print working directory
+mkdir	   		 make directory
+rm -rf			 remove tudo (recursive force) !CUIDADO: rm -ri  (interativo) é melhor!
+clear			 limpa terminal
+cat				 concatenate and display (mostra conteúdo)
+git init .			 iniciar git (pasta repositório)
